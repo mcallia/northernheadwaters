@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:46:28.773Z",
+ "updated": "2026-12-07T12:32:11.949Z",
  "items": [
   {
    "cat": "media",
@@ -86,6 +86,13 @@
    "date": "2026-10-15"
   },
   {
+   "cat": "media",
+   "source": "Mining.com.au",
+   "title": "Scottie brings finance expertise aboard gold project",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNODU4ZG9WTUZOdzdpdklMRnl2VWpfSDRYbnpzS3E2Nzl4bUwyY2JjSVR6TmlhcW5tTXk3VjE1MHRkY0dRdk8ycE0zOXBJV0J5RkxlNG1uLXJvdm44V185SXBEYlZibXVieUtNNFdnc0IyLW5BOXVZUmNObU9qYXFvdA?oc=5",
+   "date": "2026-10-02"
+  },
+  {
    "cat": "coalition",
    "source": "The Skeena",
    "title": "Hupačasath First Nation orders Cermaq to close Port Alberni salmon hatchery",
@@ -157,13 +164,6 @@
   },
   {
    "cat": "media",
-   "source": "Mining.com",
-   "title": "Ottawa’s C$500M Red Chris bet tests British Columbia grid",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZ2U3Nm9uVkp5N05QRnRISzA0UlRtMlphRHg2MlQyM1lJdzVUdDdlbzlha2QxcWZVbDdZRmZYQXFqTVozMzdoY0htZW04MGtnWUlWYVJocWhDN0FxakpHZ3ROT0lKcmdud04zX3d5R3NqQQ?oc=5",
-   "date": "2026-07-03"
-  },
-  {
-   "cat": "media",
    "source": "Mining Weekly",
    "title": "Newmont, Imperial Metals bags $500m Canadian gov support for Red Chris expansion",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU9VeFd3ZVhaWUUxXzRoNzJ1SG9lbjJGX2RuVTBaMEFONkxVbmotUk5KV2VIWWV2czJsa19seV9zY3FoeWNMR0xaazNWaUJPMC1CLS1TODRlYlZXRFRMRzFVRGVXeUZxRmtxQS0teEw2N0RfaDAyZGJIZGxVZS1ILUVuREw5OTdEdW5kZVRUMjhMZzhQSGh1djhweGMtSV8zMjlITWdBZXpvendHRXIySmtQMmlBdlhZTUpKc3JWRURzRml0?oc=5",
@@ -171,10 +171,10 @@
   },
   {
    "cat": "media",
-   "source": "APTN News",
-   "title": "Red Chris Mine in northern B.C. extends operations into 2040",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTVLaDdZZHRsWkYyVEpTazRiVzdhdk5qbTdaQ05RTm1YT3ZjMWV3YW1ORlBVZkFzZGkxb0lNbjdOb1VCRUlhbHJGVnBvQzRZdGk3Ry05cUs2M25aZ1FpWUdNWFFPMDV5V3NQVTZUV2l6Y0RNajVkeXlkQlFFelFBU2tSRlo1RW50bmlUV0VSV2NremVrcFE?oc=5",
-   "date": "2026-06-26"
+   "source": "Mining.com",
+   "title": "Ottawa’s C$500M Red Chris bet tests British Columbia grid",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZ2U3Nm9uVkp5N05QRnRISzA0UlRtMlphRHg2MlQyM1lJdzVUdDdlbzlha2QxcWZVbDdZRmZYQXFqTVozMzdoY0htZW04MGtnWUlWYVJocWhDN0FxakpHZ3ROT0lKcmdud04zX3d5R3NqQQ?oc=5",
+   "date": "2026-07-03"
   },
   {
    "cat": "media",
