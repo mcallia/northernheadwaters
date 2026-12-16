@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:34:04.478Z",
+ "updated": "2026-12-16T00:42:20.171Z",
  "items": [
   {
    "cat": "media",
@@ -45,9 +45,16 @@
   },
   {
    "cat": "media",
-   "source": "Mining.com",
+   "source": "The Northern Miner",
    "title": "Newmont prices Red Chris expansion at up to $4.8B",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jTkxGQUcxTGoyMDFybWdVQVJnVExXZUxHMkNxdlFidVlUSnZsZ0s3cGZpdkxTT0hhcDRWenN4ZzltcWdoUFoxWldJZUJtam1TcG1wbHo0VFdMZWpoamdGLXEwRm53cWxDT1pTenA1alNkV1VRWUU1YmNVeVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVV0RHdIYUd6T1hFNFBoZG9UU0dEcEZTalIwVDN3S0haY0xHWUwtS1dQQTVjcUxFVURuTTNPbjR0YmZlQWdhV0xwMkY4TnA4a3pxVjBjNVhnODdOdGtpd3JsZzgxSHZkOWNtS0U2eDV3T2FnTGQySHgwOHEwa290MlNaQ1I2bmwzTTktbnljdnFqc1dpUUdjb0wzSQ?oc=5",
+   "date": "2026-10-23"
+  },
+  {
+   "cat": "media",
+   "source": "www.mining-journal.com",
+   "title": "Newmont boosts profits on higher gold prices",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTlOTHE5WEJNN0dXZnFqY3RVSHNfZkRFaDFpZGdmSU9RcGVxbG9zblkxa09PUi1Vblp1YUlBeXpZa0JhX2FDWGQxZ1pCVHFRazJtdDBJU00xY01FcHZpa19YRzUtM0U4NEhFN0FzWE9RODB6WWJsQ0JKM0kxTVc0Qno1N01nOXpqVEEyQ1kzeWZhVy1jWFJFVXpn?oc=5",
    "date": "2026-10-23"
   },
   {
@@ -59,9 +66,9 @@
   },
   {
    "cat": "media",
-   "source": "Yahoo Finance",
+   "source": "Investing News Network",
    "title": "Goldstorm Metals Completes 2026 Exploration Program and Provides Initial Results from Rock Sampling at the Crown Property, located in British Columbia's Golden Triangle",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjVJRVJoNWttcFg3ZWY5UXRydF93cG1VWUxVU1pCZE9XeEN3NzRtN1pGRjJuSEY1Zi1ZSWN4d3RBemhxR0hwRmEzWmtjVjFyY0I4LVltUXNkaGluSXFXdHpxMGJhOXU4bFg4MlpranNMQVR1ZS1BUE9RcUo3ellLNWlmMHc4ODRUOVJMTTJQcTM4N0YwelNjVHk0LURDWUhVSDh1VHRnU1dYMm9rUzV1eE5LSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOanZuUDR2NXBGeHZKQkI4bjU1WV9aRHlidUZfczFtcTVOSG5DWEdKX3BIaGo2Qkg2aEJpZmlPNnVBYkthRnRzLWFiRFRqTTJPVXFJdmY5UDRpUFJPUUVRX1M1cWZtdzFHWmFfS3RsOUxwRXdZSjJZdUNqVk1uOVBTOXNjNHZZQ3RKaE14R0NfMjdmLV9FVWx6MlVRU3h2SGxUSWpjTzVta2ppLUZzMDN2cTJsMVc5OXQ4SDQxVS1EaFJIR0pNSjF5S2JFbWdRR0lNYWVsUjhXeEJ4NVA3M3lWbEJWT01VaS05WUwyUHp6VjltNUh3ZzBDOUMtSC1DeEpDMnA5MUJORFlka1dSa2I4VlJrRl96aThGYXdLdl9YTQ?oc=5",
    "date": "2026-10-15"
   },
   {
@@ -100,13 +107,6 @@
    "date": "2026-07-24"
   },
   {
-   "cat": "media",
-   "source": "Mining.com",
-   "title": "Barrick makes Golden Triangle bet with 9.9% Kingfisher stake",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0k0NWw3bjZtcFAwR05aNHcwbjRCdzNsOEZNaW14M3JYdlNhVU9KeUdXUVl0dFhKYkh1WjJYT2ZvNzBSLUFLcWF0OERoSTdWcjZHVFIxUEl4TUNUWFA1a1hyUUJjbXZWaDA5MXFjOFQySzRZaUh4dW12eEZhY3ZRYzFBOUlPazlGbmpv?oc=5",
-   "date": "2026-07-21"
-  },
-  {
    "cat": "campaign",
    "source": "Northern Headwaters",
    "title": "Three protected areas, one deadline: say yes to the Meziadin, the Klappan and Dene K'éh Kusān by Aug 4",
@@ -118,13 +118,6 @@
    "source": "Mining.com",
    "title": "Canada commits $352M to Red Chris mine expansion in British Columbia",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1A1b3RuSFYwU0N2VXJOckdBQ1ZzYlh6TG9SRWo1ZnBzekx3NHZ6WHNMd012UzFZMkNjbl9YRmVzMFpvbzkwZWdxSmg5V0NRdkpNN3o2aWJ4MklXeEZDRGljN1RBbTQ4d2s2Q3dxcTBsbGh5LWhfRjdWVWtwSnFFWThWWm5GUzRhQ1Y1LXF2NWN3czZ2dVFhV2s5WVVzdWs?oc=5",
-   "date": "2026-07-03"
-  },
-  {
-   "cat": "media",
-   "source": "Mining Weekly",
-   "title": "Newmont, Imperial Metals bags $500m Canadian gov support for Red Chris expansion",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU9VeFd3ZVhaWUUxXzRoNzJ1SG9lbjJGX2RuVTBaMEFONkxVbmotUk5KV2VIWWV2czJsa19seV9zY3FoeWNMR0xaazNWaUJPMC1CLS1TODRlYlZXRFRMRzFVRGVXeUZxRmtxQS0teEw2N0RfaDAyZGJIZGxVZS1ILUVuREw5OTdEdW5kZVRUMjhMZzhQSGh1djhweGMtSV8zMjlITWdBZXpvendHRXIySmtQMmlBdlhZTUpKc3JWRURzRml0?oc=5",
    "date": "2026-07-03"
   },
   {
@@ -182,6 +175,13 @@
    "title": "Province approves underground expansion for Red Chris Mine in northwest B.C.",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnQ0V09nbURXeVQ3enBScmdXMWlhRlNpU3B0c0VDbkpOOEpnWHU3TXlNZ1VRYzFMWjlnaXNqMm5Cb3MtRU03X0ZxUXRvcFVDM2tnZVRmRVJISThXV3gwR1lQbWJIeUs2VzB1MU1RNTM4N2tFWF9kY2dRZ3JwWU5UQl9uekFnLWdwelE?oc=5",
    "date": "2026-06-19"
+  },
+  {
+   "cat": "media",
+   "source": "Resource Works",
+   "title": "World’s largest gold miner plans overhaul of B.C. mine, estimated at approximately $3B |",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFJpNnJWT3B5YTM0T3dIT0lKSEZKZk5kX1FZODJfV3c3OGw2Vi1VVXVEMEdnV05KMHZhRkt0WXV3eFdNMXRfdkhlM2lES1JRdGF2b0FqZTRNSFYxanJESFFjWW5zUThiNlNXT3FsQzNlc0V5RURfa0ZtcGtDU09wN0FmeUlzWnpVSnA0TGZSbmkxeFk?oc=5",
+   "date": "2026-02-13"
   },
   {
    "cat": "media",
