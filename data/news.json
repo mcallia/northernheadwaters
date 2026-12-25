@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T06:34:06.786Z",
+ "updated": "2026-12-25T12:30:16.437Z",
  "items": [
+  {
+   "cat": "media",
+   "source": "TradingView",
+   "title": "Kingfisher Reports Annual General and Special Meeting Voting Results",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWtvVEFObGlDZk5xdUpaWXRkcDFMaHlkd3ZZcTFvNkJBUXJCVzNWay1tdElzSTN0dVpUeC10UldPeGVER1FFb1kzV25nenJ0cUprTDVKS3hIdFFFbHM0X2xTS2F6QzdyckM5Y0t1T2NhQnR3ODVIS3FBbHNxcEJrejIyTWxBVDB0SXJSR0F0czgtblhIMlVkU3JmN0xpUUFpdTRDTktmZk9Zb3NrMUVKY1pOTHFuSXJwM3Q5OUtHMHplV2FCRzdXTnktaw?oc=5",
+   "date": "2026-12-11"
+  },
   {
    "cat": "media",
    "source": "Crux Investor",
@@ -21,13 +28,6 @@
    "title": "Goldstorm Metals Intersects High-Grade Gold, Silver and Copper in the Final Four Holes at the Crown Property, on Trend with KSM and Treaty Creek Deposits in British Columbia’s Golden Triangle",
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNndTZ1l2UmhORlpqQUd1cTRxX3NBZ1A5RGkxYXNZNG1kamtCRDd2cTgyMVdYTzRxc3FnclBFZllWNGl4dWhsd2ZYYUxHN3Q5YW1JekcwUGh0RDNqRTJlQ2NPdVNZbWd2ZXFUMFRQOV85TjNiX3hCWmlBNWREWmpoSTQ1b1NTTFNDbU00aEhQV0JpVmhBQmRaOG1GQS1aMzJ5SnpuSjVCV3ZpN1V5RTlZMU5xQkkxUWk5T2lfeGVKZ09ocHdicUZVRy1iTnVGLXVIMnFaeFdMTnBIUjcyYkh0cS1VaFViLVFsdDVWNlE0RUdBYVdqU1c4Smt4dTgycWRjNE4zaTUtcTd5UUZjVy1oS2FERV9uUXMyV2NOOHo2c2NJV0dhbUFWZERhNUJuVGFaOFpobGQwVVJFbkk?oc=5",
    "date": "2026-12-01"
-  },
-  {
-   "cat": "coalition",
-   "source": "Tahltan Central Government",
-   "title": "Tahltan Supplier Forum brings businesses and industry together in Prince George",
-   "url": "https://tahltan.org/tahltan-supplier-forum-brings-businesses-and-industry-together-in-prince-george/",
-   "date": "2026-11-27"
   },
   {
    "cat": "media",
@@ -129,16 +129,16 @@
   },
   {
    "cat": "media",
-   "source": "Mining.com",
-   "title": "Ottawa’s C$500M Red Chris bet tests British Columbia grid",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZ2U3Nm9uVkp5N05QRnRISzA0UlRtMlphRHg2MlQyM1lJdzVUdDdlbzlha2QxcWZVbDdZRmZYQXFqTVozMzdoY0htZW04MGtnWUlWYVJocWhDN0FxakpHZ3ROT0lKcmdud04zX3d5R3NqQQ?oc=5",
+   "source": "Mining Weekly",
+   "title": "Newmont, Imperial Metals bags $500m Canadian gov support for Red Chris expansion",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU9VeFd3ZVhaWUUxXzRoNzJ1SG9lbjJGX2RuVTBaMEFONkxVbmotUk5KV2VIWWV2czJsa19seV9zY3FoeWNMR0xaazNWaUJPMC1CLS1TODRlYlZXRFRMRzFVRGVXeUZxRmtxQS0teEw2N0RfaDAyZGJIZGxVZS1ILUVuREw5OTdEdW5kZVRUMjhMZzhQSGh1djhweGMtSV8zMjlITWdBZXpvendHRXIySmtQMmlBdlhZTUpKc3JWRURzRml0?oc=5",
    "date": "2026-07-03"
   },
   {
    "cat": "media",
-   "source": "Mining Weekly",
-   "title": "Newmont, Imperial Metals bags $500m Canadian gov support for Red Chris expansion",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU9VeFd3ZVhaWUUxXzRoNzJ1SG9lbjJGX2RuVTBaMEFONkxVbmotUk5KV2VIWWV2czJsa19seV9zY3FoeWNMR0xaazNWaUJPMC1CLS1TODRlYlZXRFRMRzFVRGVXeUZxRmtxQS0teEw2N0RfaDAyZGJIZGxVZS1ILUVuREw5OTdEdW5kZVRUMjhMZzhQSGh1djhweGMtSV8zMjlITWdBZXpvendHRXIySmtQMmlBdlhZTUpKc3JWRURzRml0?oc=5",
+   "source": "Mining.com",
+   "title": "Ottawa’s C$500M Red Chris bet tests British Columbia grid",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xZ2U3Nm9uVkp5N05QRnRISzA0UlRtMlphRHg2MlQyM1lJdzVUdDdlbzlha2QxcWZVbDdZRmZYQXFqTVozMzdoY0htZW04MGtnWUlWYVJocWhDN0FxakpHZ3ROT0lKcmdud04zX3d5R3NqQQ?oc=5",
    "date": "2026-07-03"
   },
   {
@@ -182,13 +182,6 @@
    "title": "Province approves underground expansion for Red Chris Mine in northwest B.C.",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnQ0V09nbURXeVQ3enBScmdXMWlhRlNpU3B0c0VDbkpOOEpnWHU3TXlNZ1VRYzFMWjlnaXNqMm5Cb3MtRU03X0ZxUXRvcFVDM2tnZVRmRVJISThXV3gwR1lQbWJIeUs2VzB1MU1RNTM4N2tFWF9kY2dRZ3JwWU5UQl9uekFnLWdwelE?oc=5",
    "date": "2026-06-19"
-  },
-  {
-   "cat": "media",
-   "source": "Streetwise Reports",
-   "title": "Decade Resources Ltd. Advances Multiple Drill-Ready Projects in British Columbia's Golden Triangle Amid 2026 Metals Market Strength",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVldUNVVqdGhjYi1MLWlSZ1lNNlR6dHVBM0R4dzBfT2wyY1BaelNfSUoybFlHNFRjS1BKTFZ3cktDWnZlei11Qi1YR0lxRGxWSUVuWXBnMFJoU1M4LWZxY0NtNjVvUlYzaVU5bVZCaFd1dUt6YldpZHZWSGk2X1lHNXNCOUdOQkVldDc2UmV5alNNZFozVk9WclM1c0Z1bl9jbW9XZWhTYjJvdndfMXNDRzRvOVYyUHNZZ0JpREZKS1ZNWEM0UlZrSW41WjNtT1FkUTVMTjlMaGZKZ1NxMDZKVkRNQmNweG5YMTc5ZGk4WEFUb1lYdi1WV3YxTXZpck1XdkE1UnBZbV9pUXVwWVBpYTVVZ0Uzdw?oc=5",
-   "date": "2026-06-13"
   },
   {
    "cat": "media",
